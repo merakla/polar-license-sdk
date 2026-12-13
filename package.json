@@ -1,0 +1,17 @@
+{
+  "name": "@merakla/polar-license-sdk",
+  "version": "1.0.0",
+  "description": "Lightweight TypeScript & PHP 8.1+ license verification client for Polar.sh digital products.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
